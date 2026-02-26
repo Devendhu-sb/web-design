@@ -1,0 +1,1 @@
+I developed a responsive e-commerce website using HTML, CSS, and Bootstrap. This project provided me with valuable hands-on experience in building a website that adapts seamlessly across different devices, ensuring both functionality and a user-friendly design.
